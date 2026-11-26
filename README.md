@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I’m Shiva1368 👋
 
 I build responsive web experiences and e-commerce interfaces, with a focus on clear user journeys, visual detail, and maintainable front-end code.

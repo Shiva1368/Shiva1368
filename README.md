@@ -1,38 +1,47 @@
-# Hi, I’m Shiva1368 👋
+Hi, I'm Shiva 👋
 
-I build responsive web experiences and e-commerce interfaces, with a focus on clear user journeys, visual detail, and maintainable front-end code.
+Software Developer | Front-End Engineer | Interactive & Game Projects
 
-## Focus
+I build polished, responsive digital experiences with an emphasis on usability, visual quality, and maintainable code. My work spans React/TypeScript applications, bilingual interfaces, and independent game prototypes.
 
-- React, TypeScript, JavaScript, HTML, and CSS
-- Vite, TanStack Start, and TanStack Router
-- Tailwind CSS and Radix UI
-- Bilingual English/Persian interfaces and right-to-left layouts
-- Supabase integrations
+Technical Skills
 
-## Selected projects
+- Languages: TypeScript, JavaScript, C#, HTML, CSS
+- Front End: React, Vite, TanStack Start, TanStack Router, Tailwind CSS
+- UI/UX: Responsive design, component-based interfaces, English/Persian localization, RTL layouts
+- Backend & Tools: Supabase, Git, GitHub
 
-- **WebCraft Studio** — bilingual digital studio portfolio. [Visit the live site](https://webcraft.shivastudio.workers.dev/)
-- **AutoLux Parts** — self-initiated automotive storefront concept.
-- **Maison Aurelle** — self-initiated bilingual jewellery storefront concept.
-- **Volterra Motors** — self-initiated motorcycle showroom concept.
+Selected Work
 
-The three storefront projects are portfolio concepts, not client commissions or operating businesses. Their source repositories are private at present.
+🎮 "Gem Relay" (https://github.com/Shiva1368/gem-relay)
 
-## Connect
+A match-3 game prototype built with React and TypeScript.
 
-- GitHub: [@Shiva1368](https://github.com/Shiva1368)
+- Grid-based matching gameplay and move-limited scoring
+- Campaign and progression work in development
+- Supabase-backed leaderboard integration
 
-**Shiva1368/Shiva1368** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🕹️ Unity Game Prototype
 
-Here are some ideas to get you started:
+An independent Unity game project featuring two levels, exploring gameplay implementation and level design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌐 "WebCraft Studio" (https://webcraft.shivastudio.workers.dev/)
+
+A bilingual English/Persian portfolio and digital studio experience.
+
+- Responsive interface with RTL support
+- React and TypeScript-based front end
+- Live deployment on Cloudflare Workers
+
+Areas of Interest
+
+Game development, interactive products, front-end engineering, and building clear, engaging user experiences.
+
+Connect
+
+- "GitHub" (https://github.com/Shiva1368)
+- "Portfolio — WebCraft Studio" (https://webcraft.shivastudio.workers.dev/)
+
+---
+
+Selected independent projects are portfolio work and are not presented as client commissions.

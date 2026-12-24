@@ -1,47 +1,26 @@
-Hi, I'm Shiva 👋
+# Hi, I'm Shiva 👋
 
-Software Developer | Front-End Engineer | Interactive & Game Projects
+**Junior Front-End / Software Developer** · Computer Software Engineering graduate (2026)
 
-I build polished, responsive digital experiences with an emphasis on usability, visual quality, and maintainable code. My work spans React/TypeScript applications, bilingual interfaces, and independent game prototypes.
+I build interactive web applications and games, with a background in UI/UX and graphic design.
 
-Technical Skills
+## Featured projects
 
-- Languages: TypeScript, JavaScript, C#, HTML, CSS
-- Front End: React, Vite, TanStack Start, TanStack Router, Tailwind CSS
-- UI/UX: Responsive design, component-based interfaces, English/Persian localization, RTL layouts
-- Backend & Tools: Supabase, Git, GitHub
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Gem Relay](https://github.com/Shiva1368/gem-relay) · [Play](https://gem-relay.shivastudio.workers.dev/) | Match-3 puzzle game with a 10-level campaign, installable as a PWA | React, TypeScript, Vite |
+| [WebCraft Studio](https://webcraft.shivastudio.workers.dev/) | Bilingual English/Persian portfolio site with RTL support | React, TypeScript, Cloudflare Workers |
+| [Human Evolution](https://github.com/Shiva1368/simple-platformer) | 2D platformer with five levels and a boss fight | HTML5 Canvas, JavaScript |
+| [Unity 2D Adventure](https://github.com/Shiva1368/unity-2d-adventure) | Small platformer with one playable level | Unity, C# |
+| [MLOps Pipeline](https://github.com/Shiva1368/mlops-classification-pipeline) | Educational ML pipeline with tests and CI | Python, scikit-learn, Docker |
 
-Selected Work
+## Skills
 
-🎮 "Gem Relay" (https://github.com/Shiva1368/gem-relay)
+- **Languages:** TypeScript, JavaScript, C#, HTML, CSS, Python (academic and portfolio projects)
+- **Front end:** React, Vite, Tailwind CSS, TanStack Start, responsive and RTL interfaces
+- **Tools:** Git, GitHub Actions, Supabase, Cloudflare Workers
+- **Design:** Figma, Adobe XD, Photoshop, Illustrator
 
-A match-3 game prototype built with React and TypeScript.
+## Contact
 
-- Grid-based matching gameplay and move-limited scoring
-- Campaign and progression work in development
-- Supabase-backed leaderboard integration
-
-🕹️ Unity Game Prototype
-
-An independent Unity game project featuring two levels, exploring gameplay implementation and level design.
-
-🌐 "WebCraft Studio" (https://webcraft.shivastudio.workers.dev/)
-
-A bilingual English/Persian portfolio and digital studio experience.
-
-- Responsive interface with RTL support
-- React and TypeScript-based front end
-- Live deployment on Cloudflare Workers
-
-Areas of Interest
-
-Game development, interactive products, front-end engineering, and building clear, engaging user experiences.
-
-Connect
-
-- "GitHub" (https://github.com/Shiva1368)
-- "Portfolio — WebCraft Studio" (https://webcraft.shivastudio.workers.dev/)
-
----
-
-Selected independent projects are portfolio work and are not presented as client commissions.
+📧 Shivahoseini1368@gmail.com · Open to relocation

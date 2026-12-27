@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">KAVO — Specialty coffee logo concept</title>
+  <desc id="desc">Bold charcoal wordmark with a warm terracotta coffee bean and cup-inspired geometric emblem.</desc>
+  <rect width="1200" height="700" fill="#F3E9DC"/>
+  <g transform="translate(600 230)">
+    <path d="M-118 -64 H82 V55 C82 103 43 138 -5 138 H-31 C-79 138 -118 103 -118 55Z" fill="#252522"/>
+    <path d="M82 -31 H112 C154 -31 154 48 112 48 H82" fill="none" stroke="#252522" stroke-width="22" stroke-linecap="round"/>
+    <path d="M-18 -53 C-77 -15 -73 62 -8 91 C49 64 55 -14 -18 -53Z" fill="#C96C45"/>
+    <path d="M-18 -42 C-4 -5 -6 39 -8 78" fill="none" stroke="#F3E9DC" stroke-width="7" stroke-linecap="round"/>
+    <path d="M-150 158 H145" stroke="#C96C45" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <text x="600" y="500" text-anchor="middle" fill="#252522" font-family="Arial, Helvetica, sans-serif" font-size="112" font-weight="800" letter-spacing="19">KAVO</text>
+  <text x="600" y="555" text-anchor="middle" fill="#A65336" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="9">COFFEE ROASTERS</text>
+</svg>

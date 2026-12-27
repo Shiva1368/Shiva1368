@@ -4,6 +4,8 @@ Original vector logo concepts by **Shiva Hoseini**.
 
 This collection demonstrates brand identity thinking across three different sectors. These are **speculative portfolio concepts**, not client commissions or claims of commercial deployment.
 
+![Three original identity directions](identity-overview.svg)
+
 ## Concepts
 
 ### 01 — AURELIA

@@ -14,6 +14,10 @@ I build interactive web applications and games, with a background in UI/UX and g
 | [Unity 2D Adventure](https://github.com/Shiva1368/unity-2d-adventure) | Small platformer with one playable level | Unity, C# |
 | [MLOps Pipeline](https://github.com/Shiva1368/mlops-classification-pipeline) | Educational ML pipeline with tests and CI | Python, scikit-learn, Docker |
 
+## Brand & Graphic Design
+
+I also create original brand identity concepts, logos and visual systems. [View the logo portfolio](logo-portfolio/README.md).
+
 ## Skills
 
 - **Languages:** TypeScript, JavaScript, C#, HTML, CSS, Python (academic and portfolio projects)

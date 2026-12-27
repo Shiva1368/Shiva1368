@@ -23,11 +23,14 @@ Translate the agency's web design and development offering into a focused landin
 - Selected case-study cards linking to the original published studies
 - Persistent disclosure that this is an independent concept
 
-## Technology
+## Source and technology
 
 - React 18
 - Tailwind CSS utility styling
-- Cloudflare Workers hosting
+- [React component source](src/AndersonConcept.jsx) — starter component supplied for a Vite/React project; install `lucide-react` for its icons
+- Cloudflare Workers hosting for the live concept
+
+The hosted proof-of-concept currently loads React, Tailwind and the JSX transformer from public CDNs. Before treating it as a production client site, the dependencies should be bundled locally and the page should receive cross-browser, accessibility and performance testing.
 
 ## References
 

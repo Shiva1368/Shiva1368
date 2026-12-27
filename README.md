@@ -8,6 +8,7 @@ Computer Software Engineering graduate (2026). I build responsive web experience
 
 | Project | Description | Stack |
 | --- | --- | --- |
+| [Anderson Collaborative — Independent Concept](https://anderson-collaborative-concept.shivastudio.workers.dev/) · [Case study & notes](anderson-collaborative-concept/README.md) | Independent responsive website redesign concept; not commissioned by the company | React, Tailwind CSS, Cloudflare Workers |
 | [Gem Relay](https://github.com/Shiva1368/gem-relay) · [Play](https://gem-relay.shivastudio.workers.dev/) | Match-3 puzzle game with a 10-level campaign and installable PWA | React, TypeScript, Vite |
 | [WebCraft Studio](https://webcraft.shivastudio.workers.dev/) | Bilingual English/Persian portfolio site with RTL support | React, TypeScript, Cloudflare Workers |
 | [Human Evolution](https://github.com/Shiva1368/simple-platformer) | 2D platformer with five levels and a boss fight | HTML5 Canvas, JavaScript |

@@ -2,18 +2,17 @@
 
 **Front-End Developer · UI/UX Designer · Graphic Designer**
 
-Computer Software Engineering graduate (2026). I build responsive web experiences, interactive applications, and games, and create visual identities and digital/print design assets.
+Computer Software Engineering graduate (2026). I build responsive web experiences, interactive applications, and create visual identities and digital/print design assets.
 
-## Featured software projects
+## Featured software & web projects
 
-| Project | Description | Stack |
+| Project | Description | Stack / focus |
 | --- | --- | --- |
 | [Anderson Collaborative — Independent Concept](https://anderson-collaborative-concept.shivastudio.workers.dev/) · [Case study & notes](anderson-collaborative-concept/README.md) | Independent responsive website redesign concept; not commissioned by the company | React, Tailwind CSS, Cloudflare Workers |
 | [Gem Relay](https://github.com/Shiva1368/gem-relay) · [Play](https://gem-relay.shivastudio.workers.dev/) | Match-3 puzzle game with a 10-level campaign and installable PWA | React, TypeScript, Vite |
 | [WebCraft Studio](https://webcraft.shivastudio.workers.dev/) | Bilingual English/Persian portfolio site with RTL support | React, TypeScript, Cloudflare Workers |
+| Takhrib724 | Live Persian-language business website. Independently handled mobile UX corrections, fixed contact-bar opacity, improved page spacing, removed an unwanted header element, and optimized JPG images to WebP. | Website maintenance, responsive UX, image optimization |
 | [Human Evolution](https://github.com/Shiva1368/simple-platformer) | 2D platformer with five levels and a boss fight | HTML5 Canvas, JavaScript |
-| [Unity 2D Adventure](https://github.com/Shiva1368/unity-2d-adventure) | Small platformer with one playable level | Unity, C# |
-| [MLOps Pipeline](https://github.com/Shiva1368/mlops-classification-pipeline) | Educational ML pipeline with tests and CI | Python, scikit-learn, Docker |
 
 ## Graphic design & brand identity
 
@@ -23,7 +22,7 @@ Computer Software Engineering graduate (2026). I build responsive web experience
 
 ## Skills
 
-- **Languages:** TypeScript, JavaScript, C#, HTML, CSS, Python (academic and portfolio projects)
+- **Languages:** TypeScript, JavaScript, C#, HTML, CSS; Python (academic/learning level)
 - **Front end:** React, Vite, Tailwind CSS, TanStack Start, responsive and RTL interfaces
 - **Quality & delivery:** Git, GitHub Actions, CI workflows, component-based architecture
 - **Backend & cloud:** Supabase, Cloudflare Workers

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
+  <title id="title">AURELIA — Botanical skincare logo concept</title>
+  <desc id="desc">Elegant evergreen and muted gold botanical monogram with refined serif wordmark.</desc>
+  <rect width="1200" height="700" fill="#F5F1E8"/>
+  <g transform="translate(600 245)" fill="none" stroke="#23483D" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="126" stroke-width="2.5" opacity=".55"/>
+    <path d="M-66 78 L0 -92 L66 78 M-42 22 H42" stroke-width="9"/>
+    <path d="M5 -48 C72 -75 91 -120 75 -158 C34 -145 4 -112 5 -48Z" fill="#A9B88D" stroke-width="3"/>
+    <path d="M7 -48 C29 -85 52 -112 75 -158" stroke="#23483D" stroke-width="2.5"/>
+    <path d="M-6 72 C-48 38 -83 42 -103 69 C-76 102 -38 108 -6 72Z" fill="#D5B77A" stroke-width="2.5"/>
+    <path d="M-6 72 L-89 66" stroke="#23483D" stroke-width="2"/>
+  </g>
+  <text x="600" y="485" text-anchor="middle" fill="#23483D" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="17">AURELIA</text>
+  <path d="M420 525 H780" stroke="#B89B61" stroke-width="2"/>
+  <text x="600" y="570" text-anchor="middle" fill="#6F796A" font-family="Arial, Helvetica, sans-serif" font-size="19" letter-spacing="8">BOTANICAL SKINCARE</text>
+</svg>

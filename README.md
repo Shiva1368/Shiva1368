@@ -1,30 +1,37 @@
 # Hi, I'm Shiva 👋
 
-**Junior Front-End / Software Developer** · Computer Software Engineering graduate (2026)
+**Front-End Developer · UI/UX Designer · Graphic Designer**
 
-I build interactive web applications and games, with a background in UI/UX and graphic design.
+Computer Software Engineering graduate (2026). I build responsive web experiences, interactive applications, and games, and create visual identities and digital/print design assets.
 
-## Featured projects
+## Featured software projects
 
 | Project | Description | Stack |
 | --- | --- | --- |
-| [Gem Relay](https://github.com/Shiva1368/gem-relay) · [Play](https://gem-relay.shivastudio.workers.dev/) | Match-3 puzzle game with a 10-level campaign, installable as a PWA | React, TypeScript, Vite |
+| [Gem Relay](https://github.com/Shiva1368/gem-relay) · [Play](https://gem-relay.shivastudio.workers.dev/) | Match-3 puzzle game with a 10-level campaign and installable PWA | React, TypeScript, Vite |
 | [WebCraft Studio](https://webcraft.shivastudio.workers.dev/) | Bilingual English/Persian portfolio site with RTL support | React, TypeScript, Cloudflare Workers |
 | [Human Evolution](https://github.com/Shiva1368/simple-platformer) | 2D platformer with five levels and a boss fight | HTML5 Canvas, JavaScript |
 | [Unity 2D Adventure](https://github.com/Shiva1368/unity-2d-adventure) | Small platformer with one playable level | Unity, C# |
 | [MLOps Pipeline](https://github.com/Shiva1368/mlops-classification-pipeline) | Educational ML pipeline with tests and CI | Python, scikit-learn, Docker |
 
-## Brand & Graphic Design
+## Graphic design & brand identity
 
-I also create original brand identity concepts, logos and visual systems. [View the logo portfolio](logo-portfolio/README.md).
+5+ years of graphic-design practice across real client projects, including work for clients in Dubai and Turkey. Focus areas include logo design, brand identity, business cards, print collateral, and digital creatives.
+
+**[Explore the logo and brand identity portfolio](logo-portfolio/README.md)** — three original speculative identity concepts with editable SVG artwork. These concepts are clearly distinguished from paid client work.
 
 ## Skills
 
 - **Languages:** TypeScript, JavaScript, C#, HTML, CSS, Python (academic and portfolio projects)
 - **Front end:** React, Vite, Tailwind CSS, TanStack Start, responsive and RTL interfaces
-- **Tools:** Git, GitHub Actions, Supabase, Cloudflare Workers
-- **Design:** Figma, Adobe XD, Photoshop, Illustrator
+- **Quality & delivery:** Git, GitHub Actions, CI workflows, component-based architecture
+- **Backend & cloud:** Supabase, Cloudflare Workers
+- **Product design:** UI/UX, Figma, Adobe XD, wireframing, responsive design systems
+- **Graphic design:** Adobe Photoshop, Illustrator, logo design, visual identity, print and digital assets
 
 ## Contact
 
-📧 Shivahoseini1368@gmail.com · Open to relocation
+- **Portfolio:** https://webcraft.shivastudio.workers.dev/
+- **LinkedIn:** https://linkedin.com/in/shiva-hoseini-773294452
+- **Email:** shivahoseini1368@gmail.com
+- Open to remote opportunities and relocation.

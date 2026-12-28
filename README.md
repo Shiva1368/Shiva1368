@@ -17,8 +17,7 @@ A browser-based Match-3 game with a custom 7×7 engine, 10-level campaign, speci
 
 [Play the game](https://gem-relay.shivastudio.workers.dev/) · [Read the case study](https://github.com/Shiva1368/gem-relay)
 
-### 2. Takhrib724 — Live Business Website
-[![Takhrib724 website visual](https://raw.githubusercontent.com/Shiva1368/editorial-concrete-craft/main/src/assets/hero-drilling.jpg)](https://takhrib724.com)
+### 2. Takhrib724 — Online Portfolio Sample
 
 A live Persian-language construction-services website with RTL layouts, service pages, project presentation, and mobile contact actions.
 
@@ -26,7 +25,7 @@ A live Persian-language construction-services website with RTL layouts, service 
 
 **Stack:** React, TypeScript, TanStack Start, Tailwind CSS.
 
-[Visit the website](https://takhrib724.com) · [Read the case study](https://github.com/Shiva1368/editorial-concrete-craft)
+**[View online sample](https://takhrib724.com)**
 
 ### 3. Trilingual Restaurant Menu — Client Work
 [![Selected restaurant menu page](https://raw.githubusercontent.com/Shiva1368/Shiva1368/main/page-1.jpg)](https://github.com/Shiva1368/Shiva1368/tree/main/chapter-food-menu)
